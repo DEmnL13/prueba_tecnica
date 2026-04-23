@@ -1,0 +1,282 @@
+{
+  "resumen_ejecutivo": [
+    {
+      "ID_Maquinaria": "EX-301",
+      "Registros_Validos": 6,
+      "Promedio_L_por_H": 23.9,
+      "Max_L_por_H": 25.0,
+      "Min_L_por_H": 22.78,
+      "Alertas_Mecanicas": 0
+    },
+    {
+      "ID_Maquinaria": "EX-405",
+      "Registros_Validos": 5,
+      "Promedio_L_por_H": 22.75,
+      "Max_L_por_H": 23.75,
+      "Min_L_por_H": 21.88,
+      "Alertas_Mecanicas": 0
+    },
+    {
+      "ID_Maquinaria": "EX-512",
+      "Registros_Validos": 5,
+      "Promedio_L_por_H": 37.95,
+      "Max_L_por_H": 63.75,
+      "Min_L_por_H": 30.62,
+      "Alertas_Mecanicas": 1
+    }
+  ],
+  "detalle_registros": [
+    {
+      "ID_Maquinaria": "EX-301",
+      "Fecha": "2024-07-01",
+      "Operador": "Carlos Mendoza",
+      "Turno": "Matutino",
+      "Litros_Cargados": 210,
+      "Horometro_Actual": 2450,
+      "Horas_Trabajadas": NaN,
+      "Litros_por_Hora": NaN,
+      "Estado": "OK",
+      "Anomalia": "Primer registro — sin delta disponible"
+    },
+    {
+      "ID_Maquinaria": "EX-301",
+      "Fecha": "2024-07-02",
+      "Operador": "Carlos Mendoza",
+      "Turno": "Matutino",
+      "Litros_Cargados": 195,
+      "Horometro_Actual": 2458,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 24.38,
+      "Estado": "OK",
+      "Anomalia": NaN
+    },
+    {
+      "ID_Maquinaria": "EX-301",
+      "Fecha": "2024-07-03",
+      "Operador": "Carlos Mendoza",
+      "Turno": "Matutino",
+      "Litros_Cargados": 205,
+      "Horometro_Actual": 2467,
+      "Horas_Trabajadas": 9.0,
+      "Litros_por_Hora": 22.78,
+      "Estado": "OK",
+      "Anomalia": NaN
+    },
+    {
+      "ID_Maquinaria": "EX-301",
+      "Fecha": "2024-07-04",
+      "Operador": "Luis Torres",
+      "Turno": "Vespertino",
+      "Litros_Cargados": 190,
+      "Horometro_Actual": 2475,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 23.75,
+      "Estado": "OK",
+      "Anomalia": NaN
+    },
+    {
+      "ID_Maquinaria": "EX-301",
+      "Fecha": "2024-07-05",
+      "Operador": "Luis Torres",
+      "Turno": "Vespertino",
+      "Litros_Cargados": 200,
+      "Horometro_Actual": 2483,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 25.0,
+      "Estado": "OK",
+      "Anomalia": NaN
+    },
+    {
+      "ID_Maquinaria": "EX-301",
+      "Fecha": "2024-07-06",
+      "Operador": "Luis Torres",
+      "Turno": "Vespertino",
+      "Litros_Cargados": 185,
+      "Horometro_Actual": 2491,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 23.12,
+      "Estado": "OK",
+      "Anomalia": NaN
+    },
+    {
+      "ID_Maquinaria": "EX-301",
+      "Fecha": "2024-07-07",
+      "Operador": "Carlos Mendoza",
+      "Turno": "Matutino",
+      "Litros_Cargados": 195,
+      "Horometro_Actual": 2499,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 24.38,
+      "Estado": "OK",
+      "Anomalia": NaN
+    },
+    {
+      "ID_Maquinaria": "EX-405",
+      "Fecha": "2024-07-01",
+      "Operador": "Ramón Guerrero",
+      "Turno": "Matutino",
+      "Litros_Cargados": 200,
+      "Horometro_Actual": 1000,
+      "Horas_Trabajadas": NaN,
+      "Litros_por_Hora": NaN,
+      "Estado": "OK",
+      "Anomalia": "Primer registro — sin delta disponible"
+    },
+    {
+      "ID_Maquinaria": "EX-405",
+      "Fecha": "2024-07-02",
+      "Operador": "Ramón Guerrero",
+      "Turno": "Matutino",
+      "Litros_Cargados": 180,
+      "Horometro_Actual": 1008,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 22.5,
+      "Estado": "OK",
+      "Anomalia": NaN
+    },
+    {
+      "ID_Maquinaria": "EX-405",
+      "Fecha": "2024-07-03",
+      "Operador": "Ramón Guerrero",
+      "Turno": "Matutino",
+      "Litros_Cargados": 220,
+      "Horometro_Actual": 950,
+      "Horas_Trabajadas": NaN,
+      "Litros_por_Hora": NaN,
+      "Estado": "OK",
+      "Anomalia": "Horómetro no avanzó o retrocedió (anterior=1008, actual=950). Registro excluido del cálculo."
+    },
+    {
+      "ID_Maquinaria": "EX-405",
+      "Fecha": "2024-07-04",
+      "Operador": "Ramón Guerrero",
+      "Turno": "Matutino",
+      "Litros_Cargados": 175,
+      "Horometro_Actual": 958,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 21.88,
+      "Estado": "OK",
+      "Anomalia": NaN
+    },
+    {
+      "ID_Maquinaria": "EX-405",
+      "Fecha": "2024-07-05",
+      "Operador": "Pedro Salinas",
+      "Turno": "Vespertino",
+      "Litros_Cargados": 190,
+      "Horometro_Actual": 966,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 23.75,
+      "Estado": "OK",
+      "Anomalia": NaN
+    },
+    {
+      "ID_Maquinaria": "EX-405",
+      "Fecha": "2024-07-06",
+      "Operador": "Pedro Salinas",
+      "Turno": "Vespertino",
+      "Litros_Cargados": 185,
+      "Horometro_Actual": 974,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 23.12,
+      "Estado": "OK",
+      "Anomalia": NaN
+    },
+    {
+      "ID_Maquinaria": "EX-405",
+      "Fecha": "2024-07-07",
+      "Operador": "Pedro Salinas",
+      "Turno": "Vespertino",
+      "Litros_Cargados": 180,
+      "Horometro_Actual": 982,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 22.5,
+      "Estado": "OK",
+      "Anomalia": NaN
+    },
+    {
+      "ID_Maquinaria": "EX-512",
+      "Fecha": "2024-07-01",
+      "Operador": "Jorge Vidal",
+      "Turno": "Matutino",
+      "Litros_Cargados": 230,
+      "Horometro_Actual": 3800,
+      "Horas_Trabajadas": NaN,
+      "Litros_por_Hora": NaN,
+      "Estado": "OK",
+      "Anomalia": "Primer registro — sin delta disponible"
+    },
+    {
+      "ID_Maquinaria": "EX-512",
+      "Fecha": "2024-07-02",
+      "Operador": "Jorge Vidal",
+      "Turno": "Matutino",
+      "Litros_Cargados": 245,
+      "Horometro_Actual": 3808,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 30.62,
+      "Estado": "OK",
+      "Anomalia": NaN
+    },
+    {
+      "ID_Maquinaria": "EX-512",
+      "Fecha": "2024-07-03",
+      "Operador": "Jorge Vidal",
+      "Turno": "Matutino",
+      "Litros_Cargados": 260,
+      "Horometro_Actual": 3816,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 32.5,
+      "Estado": "OK",
+      "Anomalia": NaN
+    },
+    {
+      "ID_Maquinaria": "EX-512",
+      "Fecha": "2024-07-04",
+      "Operador": "Jorge Vidal",
+      "Turno": "Matutino",
+      "Litros_Cargados": 0,
+      "Horometro_Actual": 3816,
+      "Horas_Trabajadas": NaN,
+      "Litros_por_Hora": NaN,
+      "Estado": "OK",
+      "Anomalia": "Horómetro no avanzó o retrocedió (anterior=3816, actual=3816). Registro excluido del cálculo."
+    },
+    {
+      "ID_Maquinaria": "EX-512",
+      "Fecha": "2024-07-05",
+      "Operador": "Jorge Vidal",
+      "Turno": "Matutino",
+      "Litros_Cargados": 510,
+      "Horometro_Actual": 3824,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 63.75,
+      "Estado": "ALERTA MECÁNICA",
+      "Anomalia": "Carga inusualmente alta (510 L). Posiblemente acumula dos días. Se calcula pero se marca."
+    },
+    {
+      "ID_Maquinaria": "EX-512",
+      "Fecha": "2024-07-06",
+      "Operador": "Jorge Vidal",
+      "Turno": "Matutino",
+      "Litros_Cargados": 255,
+      "Horometro_Actual": 3832,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 31.88,
+      "Estado": "OK",
+      "Anomalia": NaN
+    },
+    {
+      "ID_Maquinaria": "EX-512",
+      "Fecha": "2024-07-07",
+      "Operador": "Jorge Vidal",
+      "Turno": "Matutino",
+      "Litros_Cargados": 248,
+      "Horometro_Actual": 3840,
+      "Horas_Trabajadas": 8.0,
+      "Litros_por_Hora": 31.0,
+      "Estado": "OK",
+      "Anomalia": NaN
+    }
+  ]
+}
